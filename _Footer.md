@@ -1,0 +1,1 @@
+<img src="https://github.com/CropWatchDevelopment/CropWatch/blob/master/static/logo_192.png" alt="CropWatch Logo" style="width:100px;"/>
