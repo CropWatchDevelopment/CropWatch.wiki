@@ -1,1 +1,1 @@
-![System Flow](https://docs.google.com/drawings/d/1uMPSYFW3mcU87zn6Vuv-fj-XRIEKkLTOzEqM6lczRLQ/edit?usp=sharing)
+![System Flow](https://docs.google.com/drawings/d/e/2PACX-1vR__DnSLlTxdhpf6e-NNX-qmDhM_4lesgCQXAD5Rj8oNM8NgB24BDNYYZrAVeWjqKLXY9pcfD-bSvc8/pub?w=1574&h=801)
